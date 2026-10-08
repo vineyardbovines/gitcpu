@@ -1,0 +1,19 @@
+test_01_primitive_truth_tables (tests.test_gitcpu.GitCPU) ... ok
+test_02_composed_complete_truth_tables (tests.test_gitcpu.GitCPU) ... ok
+test_03_exhaustive_four_bit_arithmetic (tests.test_gitcpu.GitCPU) ... ok
+test_04_eight_bit_ripple_overflow (tests.test_gitcpu.GitCPU) ... ok
+test_05_isa_against_independent_reference (tests.test_gitcpu.GitCPU) ... ok
+test_06_all_memory_addresses_and_traps (tests.test_gitcpu.GitCPU) ... ok
+test_07_synchronous_feedback_and_io (tests.test_gitcpu.GitCPU) ... ok
+test_08_assembler (tests.test_gitcpu.GitCPU) ... ok
+test_09_rail_validation (tests.test_gitcpu.GitCPU) ... ok
+test_10_adjacent_lines_are_not_independent (tests.test_gitcpu.GitCPU) ... ok
+test_11_history_replay_fork_hooks_and_resume (tests.test_gitcpu.GitCPU) ...
+History test repository retained: /Users/spence/dev/gitcpu/runs/run-20261007-200212-422000
+ok
+test_12_configuration_isolation_and_serial_equivalence (tests.test_gitcpu.GitCPU) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 393.471s
+
+OK

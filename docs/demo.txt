@@ -1,0 +1,130 @@
+
+  G I T C P U  /  a processor with commitment issues
+
+  [PC] → ROM mux → decoder → ALU / RAM → next-state mux → [clock]
+  Every AND/OR rail is a real git merge-file. NOT crosses two wires.
+
+ACT I — Countdown. Guest arithmetic, branching, store and load.
+  Repository: /Users/spence/dev/gitcpu/runs/run-20261007-195842-908000
+  001  PC 1  A 3  C 0  RAM [0 0 0 0]  OUT ○○○○ 0  ae064c1  678 merges / 2.19s
+  002  PC 2  A 3  C 0  RAM [3 0 0 0]  OUT ○○○○ 0  920cb6f  678 merges / 2.22s
+  003  PC 3  A 3  C 0  RAM [3 0 0 0]  OUT ○○●● 3  e6f84aa  678 merges / 2.99s
+       guest says: 3
+  004  PC 4  A 2  C 1  RAM [3 0 0 0]  OUT ○○●● 3  367d993  678 merges / 2.42s
+  005  PC 5  A 2  C 1  RAM [3 0 0 0]  OUT ○○●● 3  b09620f  678 merges / 2.36s
+  006  PC 6  A 2  C 1  RAM [2 0 0 0]  OUT ○○●● 3  4f5f8a1  678 merges / 2.19s
+  007  PC 7  A 2  C 1  RAM [2 0 0 0]  OUT ○○●● 3  6ba7119  678 merges / 2.08s
+  008  PC 1  A 2  C 1  RAM [2 0 0 0]  OUT ○○●● 3  f7eff39  678 merges / 2.24s
+  009  PC 2  A 2  C 1  RAM [2 0 0 0]  OUT ○○●● 3  2d32aee  678 merges / 2.12s
+  010  PC 3  A 2  C 1  RAM [2 0 0 0]  OUT ○○●○ 2  a4a1cde  678 merges / 2.13s
+       guest says: 2
+  011  PC 4  A 1  C 1  RAM [2 0 0 0]  OUT ○○●○ 2  4b20e4e  678 merges / 2.17s
+  012  PC 5  A 1  C 1  RAM [2 0 0 0]  OUT ○○●○ 2  e2095f6  678 merges / 2.21s
+  013  PC 6  A 1  C 1  RAM [1 0 0 0]  OUT ○○●○ 2  ffc015d  678 merges / 2.18s
+  014  PC 7  A 1  C 1  RAM [1 0 0 0]  OUT ○○●○ 2  9b46e47  678 merges / 2.12s
+  015  PC 1  A 1  C 1  RAM [1 0 0 0]  OUT ○○●○ 2  136aac9  678 merges / 2.23s
+  016  PC 2  A 1  C 1  RAM [1 0 0 0]  OUT ○○●○ 2  533029c  678 merges / 2.14s
+  017  PC 3  A 1  C 1  RAM [1 0 0 0]  OUT ○○○● 1  d049d40  678 merges / 2.30s
+       guest says: 1
+  018  PC 4  A 0  C 1  RAM [1 0 0 0]  OUT ○○○● 1  67b682e  678 merges / 2.11s
+  019  PC 8  A 0  C 1  RAM [1 0 0 0]  OUT ○○○● 1  b2b9faf  678 merges / 2.16s
+  020  PC 9  A 0  C 0  RAM [1 0 0 0]  OUT ○○○● 1  f897ad6  678 merges / 2.16s
+  021  PC A  A 0  C 0  RAM [1 0 0 0]  OUT ○○○○ 0  80608ee  678 merges / 2.86s
+       guest says: 0
+  022  PC A  A 0  C 0  RAM [1 0 0 0]  OUT ○○○○ 0  d224665  678 merges / 2.66s
+CPU halted. Your processor is 22 commits ahead of origin/main.
+
+ACT II — Guess 7.  Guest output: 1=too low · 2=too high · 3=hit
+  Repository: /Users/spence/dev/gitcpu/runs/run-20261007-195934-334000
+  001  PC 0  A 0  C 0  RAM [0 0 0 0]  OUT ○○○○ 0  4cb3db8  710 merges / 2.40s
+  Input device supplies 3.
+  002  PC 1  A 3  C 0  RAM [0 0 0 0]  OUT ○○○○ 0  f1ca969  710 merges / 2.43s
+  003  PC 2  A 3  C 0  RAM [3 0 0 0]  OUT ○○○○ 0  799998c  710 merges / 3.11s
+  004  PC 3  A C  C 0  RAM [3 0 0 0]  OUT ○○○○ 0  00b9b4f  710 merges / 2.82s
+  005  PC 4  A C  C 0  RAM [3 0 0 0]  OUT ○○○○ 0  86557de  710 merges / 2.31s
+  006  PC 5  A C  C 0  RAM [3 0 0 0]  OUT ○○○○ 0  9077a6d  710 merges / 2.29s
+  007  PC 6  A 1  C 0  RAM [3 0 0 0]  OUT ○○○○ 0  fda50a7  710 merges / 2.36s
+  008  PC 7  A 1  C 0  RAM [3 0 0 0]  OUT ○○○● 1  0afe21c  710 merges / 2.21s
+       guest says: 1
+  009  PC 7  A 1  C 0  RAM [3 0 0 0]  OUT ○○○● 1  432fa15  710 merges / 2.32s
+CPU halted. Your processor is 9 commits ahead of origin/main.
+
+ACT III — Restore checkpoint. Same past, different input.
+  002  PC 1  A 7  C 0  RAM [0 0 0 0]  OUT ○○○○ 0  8f0d01a  710 merges / 2.28s
+  003  PC 2  A 7  C 0  RAM [7 0 0 0]  OUT ○○○○ 0  bb8a05a  710 merges / 2.34s
+  004  PC 3  A 0  C 1  RAM [7 0 0 0]  OUT ○○○○ 0  7c0370c  710 merges / 2.41s
+  005  PC B  A 0  C 1  RAM [7 0 0 0]  OUT ○○○○ 0  1019737  710 merges / 2.26s
+  006  PC C  A 3  C 1  RAM [7 0 0 0]  OUT ○○○○ 0  983a511  710 merges / 2.26s
+  007  PC D  A 3  C 1  RAM [7 0 0 0]  OUT ○○●● 3  6dc2cd1  710 merges / 2.46s
+       guest says: 3
+  008  PC D  A 3  C 1  RAM [7 0 0 0]  OUT ○○●● 3  b981d7f  710 merges / 2.44s
+CPU halted. Your processor is 8 commits ahead of origin/main.
+
+  Recomputing the winning branch through Git for deterministic replay…
+    replay 1/8 ✓ 4cb3db8
+    replay 2/8 ✓ 8f0d01a
+    replay 3/8 ✓ bb8a05a
+    replay 4/8 ✓ 7c0370c
+    replay 5/8 ✓ 1019737
+    replay 6/8 ✓ 983a511
+    replay 7/8 ✓ 6dc2cd1
+    replay 8/8 ✓ b981d7f
+  Verified 8 cycles; every saved state and I/O event matches.
+
+* b981d7f (HEAD -> guess-hit) clock 0008: PC=D A=3 OUT=3
+* 6dc2cd1 clock 0007: PC=D A=3 OUT=3
+* 983a511 clock 0006: PC=C A=3 OUT=0
+* 1019737 clock 0005: PC=B A=0 OUT=0
+* 7c0370c clock 0004: PC=3 A=0 OUT=0
+* bb8a05a clock 0003: PC=2 A=7 OUT=0
+* 8f0d01a clock 0002: PC=1 A=7 OUT=0
+| * 432fa15 (guess-low) clock 0009: PC=7 A=1 OUT=1
+| * 0afe21c clock 0008: PC=7 A=1 OUT=1
+| * fda50a7 clock 0007: PC=6 A=1 OUT=0
+| * 9077a6d clock 0006: PC=5 A=C OUT=0
+| * 86557de clock 0005: PC=4 A=C OUT=0
+| * 00b9b4f clock 0004: PC=3 A=C OUT=0
+| * 799998c clock 0003: PC=2 A=3 OUT=0
+| * f1ca969 clock 0002: PC=1 A=3 OUT=0
+|/
+* 4cb3db8 (main, checkpoint) clock 0001: PC=0 A=0 OUT=0
+* 08e4d40 (origin/main) boot: immutable ROM, circuit, engine and initial state
+
+  Divergent futures — git diff guess-low guess-hit -- registers.txt memory/
+diff --git a/memory/0.txt b/memory/0.txt
+index 00750ed..7f8f011 100644
+--- a/memory/0.txt
++++ b/memory/0.txt
+@@ -1 +1 @@
+-3
++7
+diff --git a/registers.txt b/registers.txt
+index 2cf762c..c56f479 100644
+--- a/registers.txt
++++ b/registers.txt
+@@ -1,15 +1,15 @@
+-cycle = 9
+-a      = 1
+-carry  = 0
++cycle = 8
++a      = 3
++carry  = 1
+ emit   = 0
+ fault  = 0
+ halted = 1
+-m0     = 3
++m0     = 7
+ m1     = 0
+ m2     = 0
+ m3     = 0
+-out    = 1
+-pc     = 7
++out    = 3
++pc     = D
+ take   = 0
+ wait   = 0
+-output = 1
++output = 3
+
+  Keep exploring: git -C /Users/spence/dev/gitcpu/runs/run-20261007-195934-334000 log --all --graph --oneline
+  Branches are alternative executions. Merging them is not a CPU operation.

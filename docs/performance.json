@@ -1,0 +1,75 @@
+{
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "python": "3.9.6",
+  "git": "git version 2.54.0 (Apple Git-157)",
+  "runs": [
+    {
+      "program": "countdown",
+      "jobs": 1,
+      "merges_per_cycle": 678,
+      "seconds": [
+        6.949794084,
+        6.639223125,
+        6.934254082999999
+      ],
+      "median_seconds": 6.934254082999999,
+      "committed_seconds": [
+        7.006611333,
+        6.694992375000001,
+        6.985623125000002
+      ],
+      "median_committed_seconds": 6.985623125000002
+    },
+    {
+      "program": "countdown",
+      "jobs": 4,
+      "merges_per_cycle": 678,
+      "seconds": [
+        1.7198098749999993,
+        1.6976493749999975,
+        2.682535625
+      ],
+      "median_seconds": 1.7198098749999993,
+      "committed_seconds": [
+        1.7700924170000008,
+        1.7496555829999991,
+        2.7383105410000006
+      ],
+      "median_committed_seconds": 1.7700924170000008
+    },
+    {
+      "program": "guess",
+      "jobs": 1,
+      "merges_per_cycle": 710,
+      "seconds": [
+        6.9449457909999985,
+        6.701917541999997,
+        6.389636749999994
+      ],
+      "median_seconds": 6.701917541999997,
+      "committed_seconds": [
+        6.998214333,
+        6.754644291000005,
+        6.4394599580000005
+      ],
+      "median_committed_seconds": 6.754644291000005
+    },
+    {
+      "program": "guess",
+      "jobs": 4,
+      "merges_per_cycle": 710,
+      "seconds": [
+        1.7760438749999992,
+        1.797306791000004,
+        1.7782091250000036
+      ],
+      "median_seconds": 1.7782091250000036,
+      "committed_seconds": [
+        1.8277326669999994,
+        1.8471571669999989,
+        1.827799750000004
+      ],
+      "median_committed_seconds": 1.827799750000004
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+  001  PC 0  A 0  C 0  RAM [0 0 0 0]  OUT ○○○○ 0  c40883e  710 merges / 2.19s
+  Guess a nibble (0–15):   002  PC 1  A C  C 0  RAM [0 0 0 0]  OUT ○○○○ 0  20ae8ed  710 merges / 2.11s
+  003  PC 2  A C  C 0  RAM [C 0 0 0]  OUT ○○○○ 0  5e99cf8  710 merges / 2.18s
+  004  PC 3  A 5  C 1  RAM [C 0 0 0]  OUT ○○○○ 0  4c41cda  710 merges / 2.07s
+  005  PC 4  A 5  C 1  RAM [C 0 0 0]  OUT ○○○○ 0  a49f5bc  710 merges / 2.14s
+  006  PC 8  A 5  C 1  RAM [C 0 0 0]  OUT ○○○○ 0  3bc1316  710 merges / 2.08s
+  007  PC 9  A 2  C 1  RAM [C 0 0 0]  OUT ○○○○ 0  cfc22ad  710 merges / 2.14s
+  008  PC A  A 2  C 1  RAM [C 0 0 0]  OUT ○○●○ 2  1dd624a  710 merges / 2.19s
+       guest says: 2
+  009  PC A  A 2  C 1  RAM [C 0 0 0]  OUT ○○●○ 2  65c03cd  710 merges / 2.30s
+CPU halted. Your processor is 9 commits ahead of origin/main.

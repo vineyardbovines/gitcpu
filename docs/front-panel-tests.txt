@@ -1,0 +1,6 @@
+test_errors_only_on_fault_and_halt_only_on_halt (tests.test_front_panel.FrontPanel) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
