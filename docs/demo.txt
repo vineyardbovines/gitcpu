@@ -5,7 +5,7 @@
   Every AND/OR rail is a real git merge-file. NOT crosses two wires.
 
 ACT I — Countdown. Guest arithmetic, branching, store and load.
-  Repository: /Users/spence/dev/gitcpu/runs/run-20261007-195842-908000
+  Repository: runs/run-20261007-195842-908000
   001  PC 1  A 3  C 0  RAM [0 0 0 0]  OUT ○○○○ 0  ae064c1  678 merges / 2.19s
   002  PC 2  A 3  C 0  RAM [3 0 0 0]  OUT ○○○○ 0  920cb6f  678 merges / 2.22s
   003  PC 3  A 3  C 0  RAM [3 0 0 0]  OUT ○○●● 3  e6f84aa  678 merges / 2.99s
@@ -35,7 +35,7 @@ ACT I — Countdown. Guest arithmetic, branching, store and load.
 CPU halted. Your processor is 22 commits ahead of origin/main.
 
 ACT II — Guess 7.  Guest output: 1=too low · 2=too high · 3=hit
-  Repository: /Users/spence/dev/gitcpu/runs/run-20261007-195934-334000
+  Repository: runs/run-20261007-195934-334000
   001  PC 0  A 0  C 0  RAM [0 0 0 0]  OUT ○○○○ 0  4cb3db8  710 merges / 2.40s
   Input device supplies 3.
   002  PC 1  A 3  C 0  RAM [0 0 0 0]  OUT ○○○○ 0  f1ca969  710 merges / 2.43s
@@ -126,5 +126,5 @@ index 2cf762c..c56f479 100644
 -output = 1
 +output = 3
 
-  Keep exploring: git -C /Users/spence/dev/gitcpu/runs/run-20261007-195934-334000 log --all --graph --oneline
+  Keep exploring: git -C runs/run-20261007-195934-334000 log --all --graph --oneline
   Branches are alternative executions. Merging them is not a CPU operation.

@@ -11,7 +11,7 @@ python3 -m gitcpu demo
 
 Requires Python 3.9+ and Git 2.28+ on a Unix-like system. No packages to install.
 The tested versions and actual timings are in [performance](docs/PERFORMANCE.md).
-The full demo takes a few minutes. It creates fresh repositories under `runs/`
+The full demo takes a minute or two. It creates fresh repositories under `runs/`
 and never resets or rewrites the source repository.
 
 The demo runs a countdown, forks a guessing game into wrong and correct guesses,
@@ -49,7 +49,7 @@ A `0` base computes OR; a `1` base computes AND. Two rails encode each logical
 bit, so NOT swaps wire references. AND/OR compute both rails with De Morgan's
 laws. XOR, add/subtract, zero detection, ROM selection, instruction decode, RAM
 addressing, conditional jumps and every register's next-state mux are built from
-those operations. There is **no host-language runtime instruction dispatcher**.
+those operations. There is no host-language runtime instruction dispatcher.
 
 Python generates the circuit, connects files, launches Git, captures input,
 clocks completed snapshots, records commits and displays output. It never uses
@@ -101,15 +101,14 @@ directories selects another Git installation, put the recorded Git first on
 PATH (for the measured Apple Git run, `PATH=/usr/bin:/bin:/usr/sbin:/sbin`).
 
 A local branch named `origin/main` marks boot solely so the halt joke has a real
-count. It is not a remote and nothing is pushed. At an actual halt you might see:
+count. It is not a remote and nothing is pushed. At a halt you might see:
 
 > CPU halted. Your processor is 247 commits ahead of origin/main.
 
-The number is computed from the real graph; it is never hard-coded to 247.
-Faults are only printed if the circuit raises the fault latch. An actual invalid
-RAM address earns “Segmentation fault. Use git reflog to recover your brain.” We do not claim
-that merging divergent futures creates a valid machine state; replay rejects
-merge commits.
+The number is computed from the graph. Faults are only printed if the circuit
+raises the fault latch. An invalid RAM address prints “Segmentation fault. Use
+git reflog to recover your brain.” Merging divergent futures does not produce a
+valid machine state, so replay rejects merge commits.
 
 ## Tests and measurements
 
@@ -119,10 +118,10 @@ python3 -m gitcpu.benchmark --cycles 3
 GITCPU_JOBS=1 python3 -m gitcpu demo   # straightforward sequential gate execution
 ```
 
-Default execution uses four concurrent processes **on independent gates only**.
-Each gate still gets a separate `git merge-file` invocation and its own
-single-line files. No batching of multiple gates into text lines. Tests include
-an actual counterexample to that tempting shortcut.
+Default execution runs up to four independent gates concurrently. Each gate
+still gets a separate `git merge-file` invocation and its own single-line files.
+Gates are not batched into multi-line files; a test covers a counterexample
+where that would give the wrong result.
 
 Tests use real Git merges throughout, including all 512 4-bit add/subtract cases.
 Expect several minutes, not milliseconds. Test history repositories are retained
@@ -138,5 +137,9 @@ under `runs/` for inspection. See [test results and limits](docs/PERFORMANCE.md)
 - `programs/`: countdown and guessing-game guest source.
 - `tests/reference.py`: independent test-only ISA oracle.
 
-[Prior art and sources](docs/PRIOR_ART.md). No world-first or Turing-completeness
-claim: this is a finite-state 4-bit machine with a very expensive clock.
+It is a finite-state 4-bit machine with a very expensive clock. It is not Turing
+complete.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

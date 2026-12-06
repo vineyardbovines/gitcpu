@@ -40,7 +40,7 @@ No multi-line gate packing is implemented. The adjacent two-line experiment
 returned exit code **1**, with a conflict between `1,0` and `0,1`, instead of the
 independent-OR result `1,1`. Concurrency preserves separate files/processes.
 
-## Verification actually run
+## Verification run
 
 Core suite: `python3 -m unittest tests.test_gitcpu -v` — **12 groups passed in
 393.471 s**. [Full log](tests.txt). These tests all use stock Git for gates;
@@ -82,7 +82,7 @@ recomputed and matched all eight committed cycles. A separate invocation of
 saved guessing-game source capsule in a fresh process with the recorded Git
 selected on PATH.
 
-## Honest limits
+## Limits
 
 - 4-bit words, 16 ROM slots, four RAM cells, no stack/OS/interrupts or self-modifying
   code. This finite machine is not claimed to be Turing complete.
